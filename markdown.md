@@ -1,4 +1,5 @@
 Markdown file
 -------------
-#Subheading
+-------------
+Subheading
 -----------
